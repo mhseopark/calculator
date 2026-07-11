@@ -1,0 +1,6 @@
+{
+  "name": "Calculator",
+  "description": "깔끔하고 세련된 다크 모드 테마의 웹 기반 사칙연산 계산기",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
